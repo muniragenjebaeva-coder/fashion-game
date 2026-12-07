@@ -6,7 +6,7 @@ import { Brush, Eraser, Undo2, Trash2, Sparkles, BrainCircuit, RotateCcw, Shirt,
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid, LineChart, Line, Legend } from 'recharts';
 import * as THREE from 'three';
 
-const API = import.meta.env.VITE_API_URL || 'http://localhost:8000';
+const API = 'https://fashionmind-api.onrender.com';
 const labels = ['Futbolka','Shim','Sviter','Ko‘ylak','Palto','Sandal','Ko‘ylak (shirt)','Krossovka','Sumka','Botinka'];
 const english = ['T-shirt/top','Trouser','Pullover','Dress','Coat','Sandal','Shirt','Sneaker','Bag','Ankle boot'];
 const challenges = ['Futbolka chiz!','Shim chiz!','Sviter chiz!','Ko‘ylak chiz!','Palto chiz!','Sandal chiz!','Ko‘ylak chiz!','Krossovka chiz!','Sumka chiz!','Botinka chiz!'];
